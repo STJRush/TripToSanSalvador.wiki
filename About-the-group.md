@@ -1,0 +1,1 @@
+Our group is working on the code while only using one main computer.Every so often we switch positions where one person writes some code while the others research Cristopher Columbus.This technique is easy and uses one master code on one main computer.
