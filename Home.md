@@ -1,2 +1,2 @@
 Welcome to the TripToSanSalvador wiki!
-We have been making a very big game which is a game based on Cristopher Columbuses voyage.mark has done most of the typing in the code with everyone else helping to study and find out information.We have all been writing in the code and are all working hard in order to complete the code before the deadline.
+We have been making a very big game which is a game based on Christopher Columbus voyage.We have done most of the typing in the code while helping to study and find out information.We have all been writing in the code and are all working hard in order to complete the code before the deadline.
